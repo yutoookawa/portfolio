@@ -1,5 +1,27 @@
 [
   {
+    "id": 107,
+    "tag": "🏛️ 行政・社会",
+    "title": "医療保険の未来を話し合う会議が開かれたよ！",
+    "summary": "医療保険についての議論を行う社会保障審議会の会議がペーパーレスで開催されたよ。これからの医療を考える大事な集まりだ！",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77713.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 106,
     "tag": "🏛️ 行政・社会",
     "title": "アートでつながる！美術展開催",
@@ -1060,28 +1082,6 @@
     "tag": "🏛️ 行政・社会",
     "title": "上野大臣が会見を開催！",
     "summary": "上野厚生労働大臣が閣議後に記者会見を行う予定。今後の政策や重要な発表があるかも！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76679.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 57,
-    "tag": "🏛️ 行政・社会",
-    "title": "厚労大臣が最新情報を発表！",
-    "summary": "上野厚生労働大臣が閣議後に記者会見を開き、重要な政策や取り組みについて説明する予定です。",
     "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76679.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
