@@ -1,5 +1,27 @@
 [
   {
+    "id": 108,
+    "tag": "🏛️ 行政・社会",
+    "title": "電離放射線から身を守ろう！",
+    "summary": "電離放射線の危険性や障害を防ぐための取り組みについて知ろう。安全に働くための参考資料が提供されています。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/anzen/0000186714_00001.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 107,
     "tag": "🏛️ 行政・社会",
     "title": "医療保険の未来を話し合う会議が開かれたよ！",
@@ -1061,28 +1083,6 @@
     "title": "未来の自分をサポート！社会復帰の支援について",
     "summary": "社会復帰促進の取り組みが進行中。若者を含む全ての人が活躍できる社会を目指しています。",
     "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76702.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 58,
-    "tag": "🏛️ 行政・社会",
-    "title": "上野大臣が会見を開催！",
-    "summary": "上野厚生労働大臣が閣議後に記者会見を行う予定。今後の政策や重要な発表があるかも！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76679.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
