@@ -1,5 +1,27 @@
 [
   {
+    "id": 110,
+    "tag": "🏛️ 行政・社会",
+    "title": "健康危機管理の専門官募集が中止に！",
+    "summary": "健康危機管理対策推進専門官の採用の募集が取り消されたよ。詳しいことは厚生労働省のリンクをチェック！",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-torikeshi-kenkoukikikanritaisakusuishinsenmonkan.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 109,
     "tag": "🏛️ 行政・社会",
     "title": "介護保険の未来を考える会議が開催！",
@@ -1061,28 +1083,6 @@
     "title": "キャリアコンサルタント講習が中止！",
     "summary": "令和8年11月に予定されていたキャリアコンサルタント養成講習の申請説明会が中止になったよ。詳細はリンクをチェック！",
     "sourceUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/koushu_jisshi.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 60,
-    "tag": "🏛️ 行政・社会",
-    "title": "次の働き方を考える！労働条件議論の最新情報",
-    "summary": "労働政策審議会で働き方や条件について新しい提案が話し合われたよ。どんな働き方が若者にとって良いか考えよう！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76683.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
