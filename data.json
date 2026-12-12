@@ -1,5 +1,27 @@
 [
   {
+    "id": 117,
+    "tag": "🏛️ 行政・社会",
+    "title": "日本、CEPIに新たな支援決定！",
+    "summary": "日本が新型コロナウイルス対策のため、CEPIに資金を提供することが決まりました。新しいワクチン開発を支援します。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 116,
     "tag": "🏛️ 行政・社会",
     "title": "一人親方の保険制度が変わったよ！",
@@ -1061,28 +1083,6 @@
     "title": "上野大臣の最新情報！",
     "summary": "上野厚生労働大臣が閣議後に記者会見を開くことが発表されました。詳細は公式サイトでチェック！",
     "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76909.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 67,
-    "tag": "🏛️ 行政・社会",
-    "title": "健康支援の新たな取り組みがスタート！",
-    "summary": "医療と健康管理についての検討会が開催され、若者も参加できる新しい支援が話し合われます。",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76805.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
