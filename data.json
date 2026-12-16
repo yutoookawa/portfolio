@@ -1,5 +1,27 @@
 [
   {
+    "id": 121,
+    "tag": "🏛️ 行政・社会",
+    "title": "医薬品の安全性を守る会議が開かれます！",
+    "summary": "厚生労働省が医薬品の品質や安全性を評価する会議を開催。健康を守る取り組みが進行中！",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78056.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 120,
     "tag": "🏛️ 行政・社会",
     "title": "キャリア教育の未来を考えよう！シンポジウム開催",
@@ -1061,28 +1083,6 @@
     "title": "薬剤師免許がオンラインで取得できるよ！",
     "summary": "薬剤師になるための免許申請がオンラインで簡単にできるようになったよ。この新しい手続きで、手間なく申請が可能！",
     "sourceUrl": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 71,
-    "tag": "🏛️ 行政・社会",
-    "title": "キャリア相談の未来を考えよう！",
-    "summary": "キャリアコンサルタント登録制度についての重要な会議が開かれ、職業相談の質向上を目指しています。未来のキャリア支援に期待！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_76925.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
