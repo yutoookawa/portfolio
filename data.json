@@ -1,5 +1,27 @@
 [
   {
+    "id": 122,
+    "tag": "🏛️ 行政・社会",
+    "title": "企画開発係長を募集中！",
+    "summary": "厚生労働省で任期付職員（企画開発係長）を募集！興味がある人は詳細をチェックして応募してね。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-igyoukeieisenmonkanorsyusa_00002.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 121,
     "tag": "🏛️ 行政・社会",
     "title": "医薬品の安全性を守る会議が開かれます！",
@@ -1061,28 +1083,6 @@
     "title": "2025年の健康について知ろう！",
     "summary": "2025年度の衛生状況に関する報告が公開され、健康や生活環境に対する取り組みが紹介されています。",
     "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/25/",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 72,
-    "tag": "🏛️ 行政・社会",
-    "title": "薬剤師免許がオンラインで取得できるよ！",
-    "summary": "薬剤師になるための免許申請がオンラインで簡単にできるようになったよ。この新しい手続きで、手間なく申請が可能！",
-    "sourceUrl": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
