@@ -1,5 +1,27 @@
 [
   {
+    "id": 123,
+    "tag": "🏛️ 行政・社会",
+    "title": "造血幹細胞移植の最新情報が公開！",
+    "summary": "厚生科学審議会が造血幹細胞移植についての新しい資料を発表。医療の最前線情報をチェックしよう！",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77835.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 122,
     "tag": "🏛️ 行政・社会",
     "title": "企画開発係長を募集中！",
@@ -1061,28 +1083,6 @@
     "title": "労働災害が増えてる！？安全第一で働こう！",
     "summary": "最近の労働災害の発生状況を紹介。職場の安全対策が重要だよ。みんなが健やかに働ける環境を目指そう！",
     "sourceUrl": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/index.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 73,
-    "tag": "🏛️ 行政・社会",
-    "title": "2025年の健康について知ろう！",
-    "summary": "2025年度の衛生状況に関する報告が公開され、健康や生活環境に対する取り組みが紹介されています。",
-    "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/eisei_houkoku/25/",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
