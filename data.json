@@ -1,5 +1,27 @@
 [
   {
+    "id": 124,
+    "tag": "🏛️ 行政・社会",
+    "title": "家庭用冷蔵庫の部品、回収します！",
+    "summary": "家庭用冷蔵庫の一部の部品に不具合が見つかったため、自主回収が決定。安全のため、点検をおすすめ！",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77696.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 123,
     "tag": "🏛️ 行政・社会",
     "title": "造血幹細胞移植の最新情報が公開！",
@@ -1061,28 +1083,6 @@
     "title": "上野大臣が新情報を発表！",
     "summary": "上野厚生労働大臣が閣議後に行った記者会見で重要な発表がありました。その内容をチェックしてみて！",
     "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77072.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 74,
-    "tag": "🏛️ 行政・社会",
-    "title": "労働災害が増えてる！？安全第一で働こう！",
-    "summary": "最近の労働災害の発生状況を紹介。職場の安全対策が重要だよ。みんなが健やかに働ける環境を目指そう！",
-    "sourceUrl": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/index.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
