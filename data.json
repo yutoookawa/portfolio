@@ -1,5 +1,27 @@
 [
   {
+    "id": 129,
+    "tag": "🏛️ 行政・社会",
+    "title": "中小企業の退職金制度が変わる！",
+    "summary": "中小企業の退職金共済制度が見直されることになり、働く環境がより良くなるかも！詳しくチェックしよう。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78148.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 128,
     "tag": "🏛️ 行政・社会",
     "title": "働く未来を考える会議開催！",
@@ -1060,28 +1082,6 @@
     "tag": "🏛️ 行政・社会",
     "title": "歯科衛生士の未来を考えよう！",
     "summary": "歯科衛生士の仕事のあり方について、今後の方向性を話し合った結果が発表されたよ！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_77154.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 79,
-    "tag": "🏛️ 行政・社会",
-    "title": "歯科衛生士の新しい仕事スタイルが提案中！",
-    "summary": "歯科衛生士の仕事の未来についての中間報告が発表され、新たな業務や役割の可能性が議論されています。",
     "sourceUrl": "https://www.mhlw.go.jp/stf/shingi/newpage_77154.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
