@@ -1,5 +1,27 @@
 [
   {
+    "id": 131,
+    "tag": "🏛️ 行政・社会",
+    "title": "マイナポータルの機能が一時停止！",
+    "summary": "マイナポータルの一部機能が停止しているので、厚生労働省関連の手続きは注意が必要です。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78404.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 130,
     "tag": "🏛️ 行政・社会",
     "title": "年金記録を正しくしよう！",
@@ -1061,28 +1083,6 @@
     "title": "上野大臣が最新の政府対策を発表！",
     "summary": "上野厚生労働大臣が閣議後の記者会見で、今の政府の動きや政策について話すよ！詳しくはリンクをチェック！",
     "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77204.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 81,
-    "tag": "🏛️ 行政・社会",
-    "title": "令和8年の人口動態、どうなってる？",
-    "summary": "2026年6月の日本の人口動態が発表され、出生数や死亡数などのデータが報告されました。若者にとっても将来の社会を考えるきっかけに！",
-    "sourceUrl": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/m2026/06.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
