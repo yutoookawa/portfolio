@@ -1,5 +1,27 @@
 [
   {
+    "id": 139,
+    "tag": "🏛️ 行政・社会",
+    "title": "医療支援の未来を考える会議",
+    "summary": "医療扶助や健康管理について話し合う検討会が開かれ、みんなの健康を支える新しいアイデアが出されました。",
+    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78407.html",
+    "sourceName": "厚生労働省 公式サイトで詳細を見る",
+    "options": [
+      {
+        "text": "良いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "悪いと思う！",
+        "votes": 0
+      },
+      {
+        "text": "分からない",
+        "votes": 0
+      }
+    ]
+  },
+  {
     "id": 138,
     "tag": "🏛️ 行政・社会",
     "title": "健康管理支援の新しいアイデアが議論されました！",
@@ -1061,28 +1083,6 @@
     "title": "Microsoft365が落ちた！何が起こったの？",
     "summary": "Microsoft365が大規模に障害発生中！メールやアプリが使えなくて困った人が続出。詳細は公式サイトでチェック！",
     "sourceUrl": "https://www.mhlw.go.jp/stf/kinkyu/20261113.html",
-    "sourceName": "厚生労働省 公式サイトで詳細を見る",
-    "options": [
-      {
-        "text": "良いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "悪いと思う！",
-        "votes": 0
-      },
-      {
-        "text": "分からない",
-        "votes": 0
-      }
-    ]
-  },
-  {
-    "id": 89,
-    "tag": "🏛️ 行政・社会",
-    "title": "上野大臣が記者会見を開くよ！",
-    "summary": "上野厚生労働大臣が閣議後に記者会見を行うことになった。新しい政策や重要な情報が発表される予定だから、注目してね！",
-    "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_77378.html",
     "sourceName": "厚生労働省 公式サイトで詳細を見る",
     "options": [
       {
